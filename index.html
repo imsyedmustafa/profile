@@ -91,7 +91,7 @@
                 alt="Syed Mustafa Husain - Quality Audit Specialist and Procurement Leader"
                 class="portrait-img"
                 id="profileImage"
-                onerror="this.style.display='none'; document.getElementById('portraitFallback').style.display='flex';"
+                onerror="if(!this.dataset.triedRoot){this.dataset.triedRoot='1';this.src='profile.jpg';}else{this.style.display='none';document.getElementById('portraitFallback').style.display='flex';}"
               />
               <div class="portrait-fallback" id="portraitFallback" style="display: none;" aria-label="Syed Mustafa Husain Monogram">
                 <span class="monogram">SMH</span>
@@ -106,11 +106,11 @@
           <p class="section-micro-label">Worked with</p>
           <div class="worked-grid">
             <div class="worked-card">
-              <span class="worked-org">Johnson &amp; Johnson / Randstad</span>
+              <span class="worked-org">Johnson and Johnson Pvt Ltd</span>
               <span class="worked-role">Current &bull; Supplier Payment &amp; Quality Audit</span>
             </div>
             <div class="worked-card">
-              <span class="worked-org">Ethicon / Push Logistics</span>
+              <span class="worked-org">Johnson and Johnson Pvt Ltd</span>
               <span class="worked-role">2010–2022 &bull; Purchase Officer</span>
             </div>
             <div class="worked-card">
